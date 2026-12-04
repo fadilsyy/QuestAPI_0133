@@ -10,6 +10,12 @@ import com.example.pertemuan12.uicontroller.route.DestinasiEntry
 import com.example.pertemuan12.uicontroller.route.DestinasiHome
 import com.example.pertemuan12.view.HomeScreen
 import com.example.pertemuan12.view.EntrySiswaScreen
+import androidx.navigation.NavType
+import androidx.navigation.navArgument
+import com.example.pertemuan12.uicontroller.route.DestinasiDetail
+import com.example.pertemuan12.uicontroller.route.DestinasiEdit
+import com.example.pertemuan12.view.DetailSiswaScreen
+import com.example.pertemuan12.view.EditSiswaScreen
 
 @Composable
 fun DataSiswaApp(
