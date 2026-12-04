@@ -5,7 +5,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import com.example.pertemuan12.repositori.RepositoryDataSiswa
-import com.example.pertemuan12.modeldata.DataSiswa
+import com.example.pertemuan12.modeldata.DetailSiswa
+import com.example.pertemuan12.modeldata.UIStateSiswa
+import com.example.pertemuan12.modeldata.toDataSiswa
 import retrofit2.Response
 
 class EntryViewModel(private val repositoryDataSiswa:
