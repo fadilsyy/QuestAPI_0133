@@ -40,7 +40,8 @@ fun HostNavigasi(
                 navigateToItemEntry = {
                     navController.navigate(DestinasiEntry.route)
                 },
-                navigateBack = { navController.navigate(DestinasiHome.route) }
+                navigateToItemUpdate = {
+                    navController.navigate("${DestinasiDetail.route}/$it") }
             )
         }
 
