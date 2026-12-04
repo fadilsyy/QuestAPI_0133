@@ -1,7 +1,5 @@
 package com.example.pertemuan12.modeldata
 
-import com.example.pertemuan12.viewmodel.DetailSiswa
-import com.example.pertemuan12.viewmodel.toDetailSiswa
 import kotlinx.serialization.Serializable
 
 @Serializable
