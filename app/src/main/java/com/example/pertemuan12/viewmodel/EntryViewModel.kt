@@ -44,10 +44,6 @@ class EntryViewModel(private val repositoryDataSiswa:
             }
         }
     }
-
-    suspend fun saveSiswa() {
-        addSiswa()
-    }
 }
 
 data class UIStateSiswa(
