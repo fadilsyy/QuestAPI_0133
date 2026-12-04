@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.a9_restapi"
+    namespace = "com.example.pertemuan12"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.a9_restapi"
+        applicationId = "com.example.pertemuan12"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
